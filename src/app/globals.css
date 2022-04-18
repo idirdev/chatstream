@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-dark-950 text-dark-100 antialiased;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-dark-600 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-dark-500;
+  }
+}
+
+@layer components {
+  .chat-gradient {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 50%, #020617 100%);
+  }
+
+  .message-bubble {
+    @apply rounded-2xl px-4 py-2.5 max-w-[75%] break-words;
+    word-break: break-word;
+  }
+
+  .message-own {
+    @apply bg-primary-600 text-white rounded-br-md;
+  }
+
+  .message-other {
+    @apply bg-dark-800 text-dark-100 rounded-bl-md;
+  }
+
+  .message-system {
+    @apply text-center text-dark-400 text-sm py-1 italic;
+  }
+
+  .input-field {
+    @apply w-full bg-dark-800 border border-dark-700 rounded-xl px-4 py-3 text-dark-100
+           placeholder-dark-400 focus:outline-none focus:border-primary-500 focus:ring-1
+           focus:ring-primary-500 transition-colors duration-200;
+  }
+
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium px-6 py-3
+           rounded-xl transition-all duration-200 active:scale-95 disabled:opacity-50
+           disabled:cursor-not-allowed disabled:active:scale-100;
+  }
+
+  .room-tab {
+    @apply flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-medium
+           transition-all duration-200 cursor-pointer select-none;
+  }
+
+  .room-tab-active {
+    @apply bg-primary-600/20 text-primary-400 border border-primary-500/30;
+  }
+
+  .room-tab-inactive {
+    @apply text-dark-400 hover:bg-dark-800 hover:text-dark-200;
+  }
+
+  .user-badge {
+    @apply flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm;
+  }
+
+  .online-dot {
+    @apply w-2.5 h-2.5 bg-green-500 rounded-full shadow-[0_0_6px_rgba(34,197,94,0.6)];
+  }
+}
