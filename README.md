@@ -113,3 +113,27 @@ Client (React) ──emit──▶ Socket.io Server ──broadcast──▶ All
 ## License
 
 MIT
+
+---
+
+## 🇫🇷 Français
+
+Application de chat en temps réel construite avec Next.js, Socket.io, TypeScript et Tailwind CSS.
+
+### Fonctionnalités
+
+- **Messagerie en temps réel** — Livraison instantanée des messages via WebSockets
+- **Plusieurs salles** — Canaux General, Random, Tech et Gaming
+- **Indicateurs de frappe** — Voir qui est en train d'écrire avec des points animés
+- **Présence des utilisateurs** — Liste des utilisateurs en ligne avec indicateurs de statut
+- **Design responsive** — Fonctionne sur ordinateur et mobile
+- **Reconnexion automatique** — Reconnexion automatique avec retour visuel
+- **Historique des messages** — Historique des messages de la salle à la connexion (50 derniers)
+- **Notifications système** — Événements de connexion/déconnexion
+
+### Démarrage rapide
+
+```bash
+npm install
+npm run dev:all
+```
