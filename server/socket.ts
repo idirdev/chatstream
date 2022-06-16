@@ -1,5 +1,5 @@
 import { Server, Socket } from "socket.io";
-import { v4 as generateId } from "crypto";
+import { randomUUID as generateId } from "crypto";
 import type { User, Message } from "../src/lib/types";
 
 const USER_COLORS = [
